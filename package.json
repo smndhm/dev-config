@@ -65,7 +65,7 @@
     "changeset:renovate": "changesets-renovate"
   },
   "dependencies": {
-    "@eslint/json": "2.1.1",
+    "@eslint/json": "2.1.2",
     "@eslint/markdown": "8.0.3",
     "axe-core": "4.14.1",
     "husky": "9.1.7",

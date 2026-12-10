@@ -104,7 +104,7 @@
     "@changesets/cli": "3.1.0",
     "@scaleway/changesets-renovate": "4.0.8",
     "eslint": "10.16.0",
-    "oxlint": "1.96.0",
+    "oxlint": "1.97.0",
     "playwright": "1.65.2",
     "prettier": "3.10.2",
     "stylelint": "17.16.0"

@@ -1,5 +1,32 @@
 # @dume/dev-config
 
+## 1.5.1
+
+### Patch Changes
+
+- 15d5ce2: Updated dependency `eslint` to `10.15.0`.
+- faf6f21: Updated dependency `lint-staged` to `17.6.3`.
+- 3576700: Updated dependency `oxlint` to `1.96.0`.
+- 086f6b9: Updated dependency `prettier` to `3.10.1`.
+- 4fa2258: Updated dependency `lint-staged` to `17.7.0`.
+- e998fb0: Updated dependency `@changesets/cli` to `3.1.0`.
+- 7102cb3: Updated dependency `lint-staged` to `17.6.2`.
+- b7fbc71: Updated dependency `prettier` to `3.10.2`.
+- fb4593d: Updated dependency `oxlint` to `1.97.0`.
+- 64d03a9: Updated dependency `prettier` to `3.10.0`.
+- 08f9f66: Updated dependency `oxlint` to `1.93.0`.
+- 641d1a5: Updated dependency `axe-core` to `4.14.1`.
+- fa39f97: Updated dependency `stylelint-declaration-strict-value` to `1.13.0`.
+- 2743a8b: Updated dependency `eslint` to `10.16.0`.
+- dfbc841: Updated dependency `playwright` to `1.65.1`.
+- 6951cbe: Updated dependency `oxlint` to `1.95.0`.
+- 415b455: Updated dependency `playwright` to `1.65.2`.
+- 26f62c2: Updated dependency `lint-staged` to `17.6.1`.
+- 01eca56: Updated dependency `@scaleway/changesets-renovate` to `4.0.8`.
+- c0bd90e: Updated dependency `@eslint/json` to `2.1.2`.
+- 4b12dbb: Updated dependency `oxlint` to `1.94.0`.
+- b8bcf8c: Updated dependency `@scaleway/changesets-renovate` to `4.0.7`.
+
 ## 1.5.0
 
 ### Minor Changes

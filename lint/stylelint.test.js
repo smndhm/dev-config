@@ -7,14 +7,14 @@ import config from './stylelint.config.mjs';
 
 const code = '.foo {\n  color: var(--c);\n  position: absolute;\n  margin-left: var(--m);\n  display: block;\n}\n';
 
-test('reports properties out of the idiomatic order', async () => {
+test('reports properties out of the Recess order', async () => {
   const { results } = await stylelint.lint({ code, config });
   assert.deepEqual(results[0].invalidOptionWarnings, []);
   assert.deepEqual(results[0].warnings.map(({ rule }) => rule).toSorted(), ['csstools/use-logical', 'order/properties-order', 'order/properties-order']);
 });
 
-test('puts the properties in the idiomatic order with --fix', async () => {
+test('puts the properties in the Recess order with --fix', async () => {
   const { code: fixed, errored } = await stylelint.lint({ code, config, fix: true });
   assert.equal(errored, false);
-  assert.equal(fixed, '.foo {\n  position: absolute;\n  display: block;\n  color: var(--c);\n  margin-inline-start: var(--m);\n}\n');
+  assert.equal(fixed, '.foo {\n  position: absolute;\n  display: block;\n  margin-inline-start: var(--m);\n  color: var(--c);\n}\n');
 });

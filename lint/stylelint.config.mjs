@@ -1,10 +1,14 @@
 import strictValue from 'stylelint-declaration-strict-value';
+import order from 'stylelint-order';
 import useLogical from 'stylelint-use-logical';
 
+import propertiesOrder from './stylelint-order.mjs';
+
 export default {
-  extends: ['stylelint-config-standard-scss', 'stylelint-config-idiomatic-order', 'stylelint-prettier/recommended'],
-  plugins: [strictValue, useLogical],
+  extends: ['stylelint-config-standard-scss', 'stylelint-prettier/recommended'],
+  plugins: [order, strictValue, useLogical],
   rules: {
+    'order/properties-order': [propertiesOrder, { unspecified: 'bottomAlphabetical' }],
     // Kebab case, as stylelint-config-standard asks; a design token (`--ds-`) after @dume/ds's taxonomy:
     // --ds-b-{category}-{role}-{variant} for a base one, --ds-c-{component}-{category}-… for a component's,
     // --ds-l-{layout}-{category}-… for a layout's, the category from a closed list (`--ds-b-color-text-muted`,

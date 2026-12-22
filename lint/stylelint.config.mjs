@@ -2,7 +2,7 @@ import strictValue from 'stylelint-declaration-strict-value';
 import useLogical from 'stylelint-use-logical';
 
 export default {
-  extends: ['stylelint-config-standard-scss', 'stylelint-config-idiomatic-order', 'stylelint-prettier/recommended'],
+  extends: ['stylelint-config-standard-scss', 'stylelint-config-recess-order', 'stylelint-prettier/recommended'],
   plugins: [strictValue, useLogical],
   rules: {
     // Kebab case, as stylelint-config-standard asks; a design token (`--ds-`) after @dume/ds's taxonomy:

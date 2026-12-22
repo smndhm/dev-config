@@ -58,7 +58,7 @@
     "prepare": "node bin/dev-config.js hooks",
     "lint": "prettier . --check && oxlint && eslint . && pnpm dev-config sync --check",
     "lint:fix": "prettier . --write && oxlint --fix && eslint . --fix",
-    "test": "node --test 'a11y/*.test.js'",
+    "test": "node --test 'a11y/*.test.js' 'lint/*.test.js'",
     "changeset": "changeset",
     "changeset:version": "changeset version",
     "changeset:publish": "changeset publish",
@@ -70,18 +70,19 @@
     "axe-core": "4.14.1",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
-    "stylelint-config-idiomatic-order": "10.0.0",
-    "stylelint-config-standard-scss": "17.0.0",
+    "stylelint-config-recess-order": "7.10.2",
+    "stylelint-config-standard-scss": "18.0.0",
     "stylelint-declaration-strict-value": "1.13.0",
+    "stylelint-order": "9.0.0",
     "stylelint-prettier": "5.1.0",
-    "stylelint-use-logical": "2.1.3"
+    "stylelint-use-logical": "3.0.0"
   },
   "peerDependencies": {
     "eslint": ">=10",
     "oxlint": ">=1",
     "playwright": ">=1",
     "prettier": ">=3",
-    "stylelint": ">=17"
+    "stylelint": ">=18"
   },
   "peerDependenciesMeta": {
     "eslint": {
@@ -107,6 +108,6 @@
     "oxlint": "1.98.0",
     "playwright": "1.66.1",
     "prettier": "3.10.3",
-    "stylelint": "17.16.0"
+    "stylelint": "18.2.0"
   }
 }

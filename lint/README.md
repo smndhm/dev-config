@@ -42,7 +42,7 @@ export default eslintConfig;
 
 ## Stylelint
 
-SCSS, properties in idiomatic order, BEM class names. `stylelint.config.mjs`:
+SCSS, properties in Recess order (position, layout, sizes and spacing, text, then the look, logical properties included: `stylelint-config-recess-order`), BEM class names. `stylelint.config.mjs`:
 
 ```js
 export default {

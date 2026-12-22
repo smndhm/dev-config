@@ -13,6 +13,8 @@ In a repository, `renovate.json`:
 }
 ```
 
+Stylelint, its configurations and its plugins are updated together, in one branch (`groupName`): a major version of one asks for the others'.
+
 Package rules of a single repository go next to `extends`.
 
 pnpm has its own minimum release age: each repository excludes my packages from it in `pnpm-workspace.yaml`, so that a new version installs as soon as it is published:

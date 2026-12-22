@@ -17,6 +17,11 @@
       "automergeType": "branch"
     },
     {
+      "description": "Stylelint with its configurations and plugins, in one update: a major version of one asks for the others'",
+      "matchPackageNames": ["stylelint", "stylelint-*"],
+      "groupName": "Stylelint"
+    },
+    {
       "description": "My own packages, from smndhm/dev-config: no minimum release age, as pnpm's minimumReleaseAgeExclude in each repository",
       "matchPackageNames": ["@dume/*"],
       "minimumReleaseAge": "0 days"

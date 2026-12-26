@@ -1,5 +1,14 @@
 # @dume/dev-config
 
+## 2.0.1
+
+### Patch Changes
+
+- f799583: Updated dependency `lint-staged` to `17.7.1`.
+- be0ba72: Updated dependency `stylelint` to `18.3.0`.
+- 1b6f6c8: Updated dependency `oxlint` to `1.99.0`.
+- 698933b: Updated dependency `@eslint/markdown` to `9.1.0`.
+
 ## 2.0.0
 
 ### Major Changes

@@ -108,6 +108,6 @@
     "oxlint": "1.99.0",
     "playwright": "1.66.1",
     "prettier": "3.10.3",
-    "stylelint": "18.2.0"
+    "stylelint": "18.3.0"
   }
 }
